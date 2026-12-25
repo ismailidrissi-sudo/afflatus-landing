@@ -2,7 +2,7 @@
 require_once __DIR__ . '/../config.php';
 
 $page_title = "Certification BRCGS, IFS & FSSC 22000 au Maroc";
-$page_description = "Le seul consultant BRCGS officiellement approuvé en Afrique. Certification BRCGS Food Safety, IFS, FSSC 22000 — 98% de succès première tentative en 90 jours.";
+$page_description = "Consultant inscrit au registre officiel BRCGS, au Maroc et en Afrique. Certification BRCGS Food Safety, IFS, FSSC 22000 — 98% de succès première tentative en 90 jours.";
 $page_slug = "food-safety";
 $page_css = 'brand-pages';
 $gads_conversion_label = GADS_CONVERSION_LABEL_FOOD;
@@ -20,7 +20,7 @@ $nav_cta_href = '#lead-form';
 <!-- ══ STICKY BAR ══ -->
 <div class="sticky-bar">
   <span class="sticky-text"><?php
-    $sticky_brcgs_text = 'Seul consultant BRCGS officiellement approuvé au Maroc & en Afrique';
+    $sticky_brcgs_text = 'Consultant inscrit au registre officiel BRCGS — Maroc & Afrique';
     require __DIR__ . '/../includes/partials/sticky-brcgs-claim.php';
   ?></span>
   <a href="#lead-form" class="btn-sticky" data-cta="sticky-cta" data-page="food-safety">Réserver maintenant</a>
@@ -34,7 +34,7 @@ $nav_cta_href = '#lead-form';
     <div class="hero-content">
       <span class="hero-tag">BRCGS · IFS · FSSC 22000 · Food Safety</span>
       <h1>Votre certification <em>en 90 jours</em></h1>
-      <p class="hero-mechanism">Le seul consultant BRCGS approuvé en Afrique accompagne votre entreprise de la Gap Analysis à la certification — avec un taux de succès de 98% à la première tentative.</p>
+      <p class="hero-mechanism">Un consultant inscrit au registre officiel BRCGS accompagne votre entreprise de la Gap Analysis à la certification — avec un taux de succès de 98% à la première tentative.</p>
       <ul class="hero-usps">
         <li><span class="usp-icon">✓</span> Gap Analysis complète offerte (valeur 8 000 MAD) — diagnostic point par point vs exigences BRCGS v9</li>
         <li><span class="usp-icon">✓</span> Accompagnement BRCGS Food Safety, BRCGS Packaging, IFS Food, FSSC 22000 et ISO 22000</li>
@@ -207,7 +207,7 @@ require __DIR__ . '/../includes/partials/anatomy-logos-bar.php';
     </div>
     <div class="faq-accordion">
       <div class="faq-item">
-        <button type="button" class="faq-question" aria-expanded="false">Pourquoi choisir le seul consultant BRCGS approuvé en Afrique&nbsp;? <span class="faq-icon" aria-hidden="true">+</span></button>
+        <button type="button" class="faq-question" aria-expanded="false">Pourquoi choisir un consultant inscrit au registre BRCGS&nbsp;? <span class="faq-icon" aria-hidden="true">+</span></button>
         <div class="faq-answer" hidden>
           <p>L'inscription au registre BRCGS atteste des compétences auditées par l'organisme certificateur. C'est une garantie méthodologique pour vos audits Food Safety et Packaging.</p>
         </div>
@@ -321,7 +321,7 @@ require __DIR__ . '/../includes/partials/anatomy-logos-bar.php';
 
 <?php
 $anatomy_cta_headline = 'Prêt à décrocher votre certification ?';
-$anatomy_cta_sub = 'Réservez votre diagnostic gratuit avec le seul consultant BRCGS approuvé en Afrique — réponse sous 24h.';
+$anatomy_cta_sub = 'Réservez votre diagnostic gratuit avec un consultant inscrit au registre officiel BRCGS — réponse sous 24h.';
 $anatomy_cta_btn = 'Réserver mon diagnostic gratuit';
 $anatomy_cta_href = '#lead-form';
 require __DIR__ . '/../includes/partials/anatomy-bottom-cta.php';

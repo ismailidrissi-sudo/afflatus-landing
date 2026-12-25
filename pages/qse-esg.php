@@ -20,7 +20,7 @@ $nav_cta_href = '#lead-form';
 <!-- ══ STICKY BAR ══ -->
 <div class="sticky-bar">
   <span class="sticky-text"><?php
-    $sticky_brcgs_text = '🏆 Seul consultant BRCGS approuvé au Maroc & en Afrique — Systèmes QSE & ESG pour marchés internationaux';
+    $sticky_brcgs_text = '🏆 Consultant inscrit au registre officiel BRCGS — Maroc & Afrique — Systèmes QSE & ESG pour marchés internationaux';
     require __DIR__ . '/../includes/partials/sticky-brcgs-claim.php';
   ?></span>
   <a href="#lead-form" class="btn-sticky" data-cta="sticky-cta" data-page="qse-esg">Demander un devis</a>
