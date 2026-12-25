@@ -47,7 +47,8 @@ jobs:
         if: steps.ftp.outputs.ok == 'true'
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
-          server: afflatusconsulting.tech
+          # Sous-domaine ftp : le domaine racine pointe vers le CDN, qui ne répond pas en FTP
+          server: ftp.afflatusconsulting.tech
           username: ${{ secrets.FTP_USERNAME || secrets.FTP_USER }}
           password: ${{ secrets.FTP_PASSWORD || secrets.FTP_PASS }}
           server-dir: public_html/
